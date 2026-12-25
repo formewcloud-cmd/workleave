@@ -1,0 +1,6 @@
+{
+  "name": "WorkLeave Enterprise",
+  "description": "ระบบบริหารจัดการการลางานและสายการอนุมัติสำหรับองค์กร รองรับพนักงาน 400+ คน ล็อกอินด้วยรหัสพนักงาน คำนวณวันและชั่วโมงลาอัตโนมัติ อนุมัติตรงที่ผู้อนุมัติ HR ดูภาพรวม และซิงค์ข้อมูลลง Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
